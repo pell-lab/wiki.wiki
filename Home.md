@@ -23,11 +23,11 @@ We use several tools to write experiments, present stimuli, and collect data fro
 * [Recording EEG triggers (Psychtoolbox)](https://github.com/pell-lab/wiki/wiki/Recording-EEG-triggers-(Psychtoolbox))
 * Display timing accuracy diagnostics with Psychtoolbox :construction_worker: _in construction
 
-### Praat
-* _let's create a tutorial here_
-
 ### Data analysis with R 
 R is a robust open-source statistical analysis and modeling tool. Sharing code with others and using others' code is the best way to learn and ensure methodological consistency across studies.
+* _let's create a tutorial here_
+
+### Praat
 * _let's create a tutorial here_
 
 ### Neuroimaging data processing and analysis with MATLAB
