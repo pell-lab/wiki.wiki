@@ -19,7 +19,7 @@ Tutorials and workflows for operating the equipment in our EEG room to successfu
 
 ### Writing experiments
 We use several tools to write experiments, present stimuli, and collect data from participants. Here we collect tutorials, code, FAQs, and tricks to use *PsychToolbox*, *jsPsych*, etc.
-* Setting up the Cedrus response box on Psychtoolbox :scream_cat: _pending!_
+* [Using the Cedrus Response box (Psychtoolbox)](https://github.com/pell-lab/wiki/wiki/Using-the-Cedrus-response-box-(Psychtoolbox))
 * [Recording EEG triggers (Psychtoolbox)](https://github.com/pell-lab/wiki/wiki/Recording-EEG-triggers-(Psychtoolbox))
 * Display timing accuracy diagnostics with Psychtoolbox :construction_worker: _in construction
 
