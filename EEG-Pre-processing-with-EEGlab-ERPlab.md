@@ -72,6 +72,91 @@ Now you need to filter the data (remove high- and low-frequency noise)
 
 # 3. Manual rejection
 
+* Go to Plot > Channel data (scroll). The plot should look like this:
+
+![image](https://user-images.githubusercontent.com/77683517/212362159-71a808e0-8b98-487d-b413-2975bba0306d.png)
+
+* You can change the amplitude scale at the bottom right of the window. Put it to 100.
+
+In this step, you will manually remove non-important and noisy data. To do that, you can start by clicking anywhere on the plot, at the time point where you want to start deleting. As you move your mouse, the region you encompass will be highlighted in green. Click once more to stop highlighting. The region that you have highlighted is then marked for rejection, which will be done if you click on "REJECT". You can highlight as many regions as you want before clicking on reject. To scroll through the data, you can use the arrows and time input box at the bottom left of the window.
+
+**IMPORTANT:** Manual rejection is only made to clean up the really noisy data to facilitate the ICA step that comes afterwards. A more fine-grained, automatic artifact rejection will be performed at a later stage. Do not be too conservative - only reject large noise patches such as motor movements, long drifts, and big alpha waves. DO NOT remove artifacts related to eye movement and blinks unless they are very irregular (e.g., 3 blinks at a time). Eye artifacts will be corrected at the ICA step.
+
+* In a first step, choose a large time range display (100s) by going to Settings > Time range to display.
+* Delete the initial part of the data (setup and practice), breaks between blocks, and the final part of the data after the last event. 
+* Click on REJECT. This will prompt you to name the new dataset. Rename it as subXX_MR, but you don't need to save the file to a folder yet.
+
+* Re-open Plot > Channel data (scroll)
+
+* Go to Display -> Remove DC offset (after clicking it will read Do not remove DC offset).
+
+* In Settings > Time range to display, chose a time range between 5s and 15s depending on your comfort reading. I prefer 15 as it is faster to go through. Whatever you choose, I recommend you keep the same time range for all your subjects to be consistent in your rejection strategy.
+
+* Remove overly noisy data as described above. If a single channel is too noisy:
+   * For 2 minutes or less, reject the entire segment.
+   * For more than 2 minutes, leave it as is and make a note of the channel. It will have to be removed from ICA and interpolated later.
+
+* Once you have gone through the whole dataset, Click on REJECT and save the file as subXX_MR.set in the Manual Rejection folder.
+
+
+# 4. ICA (_ICA)
+
+ICA (Independent Component Analysis) allows you to correct artifacts without deleting data. The artifacts we are interested in removing are mostly ocular artifacts, although regular artifacts such as heartbeat may also be removed if they appear. 
+What ICA does is parse the EEG data and try to decompose it into "components" that are most independent from each other. Because ocular artifacts such as blinks and linear movements are very regular and highly independent from the rest of the data ( they are not related to brain activity), they are easy to find using ICA. Once we find the components that represent these artifacts, we can remove these components and "recompose" the data without them. This way, we get rid of artifacts without altering the information that we are really interested in.
+
+* Go to Tools > Decompose data by ICA The following box will appear.
+
+![image](https://user-images.githubusercontent.com/77683517/212371032-805595ba-5588-4c70-97ed-06c38ddca0ca.png)
+
+* If excessive noise is present throughout all experiment in any nonfrontal channel nor in TP9 or TP10, it can be masked from the ICA using the “…channels” button so that it will not contribute to the ICA step. avoid doing it unless really unclear data are present.
+
+*  Leave everything as it is and click OK. ICA will take several hours to complete. 
+
+After the ICA is done, go to Edit>Dataset info and change the dataset name to subXX_ICA, then save it with the same name ( EEGLAB > File > Save current dataset as) in the “ICA” folder.
+
+
+# 5. Remove components using ICA (_removed)
+
+* Go to Tools > Reject data using ICA > Reject components by map. There are 66 components (as many as there are channels), but the ones we are interested in will likely be among the first ones, so we can just check the first few. In Components to plot, select 1:15 and click OK.
+
+* You will see a list of topographic maps, as shown below:
+
+[INSERT IMAGE]
+
+* You can click on any component to see a bigger map, along with a temporal and a spectral plot. 
+   * Eye blinks will usually show as red patches in the front of the scalp, with very short and clearly bounded activity in the temporal plot, and a single peak in the spectral plot.
+   * Horizontal eye movements will also show as patches in the front of the scalp, but with a dual red-blue, left-right pattern. Temporally, the are also clearly bounded but a little longer than blinks.
+   * Heartbeat is more rare, and will be seen at the mastoids (if the mastoid electrode was placed just above the vein). Don't bother looking for it, but if you see a clear component, consider rejecting it.
+   * Most other components will be complex and noisy. NEVER REJECT a component unless you are absolutely sure of what it represent. If you have a doubt, you should just leave the component. If there is noise, the automatic artifact rejection will delete the segment afterwards - it's better than you altering potentially important data. 
+
+* Select the Components to Reject by clicking on Accept in each individual component (the components are marked for Rejection) and then you click on OK in the window with all the components.  
+
+* Go to Tools > Remove Components. , be sure that the lower box is empty:
+
+![image](https://user-images.githubusercontent.com/77683517/212374722-ff12c0ec-9ea3-49b3-b37b-97a20d715b7d.png)
+
+* Before accepting the removal, inspect the data by clicking Plot single trials. You will see the new data in red over the old data in black. The data should overlap as much as possible except during blinks and eye movements, where the EOGS and frontal electrodes should now be flattened:
+
+![image](https://user-images.githubusercontent.com/77683517/212375242-8ad4742e-b549-4985-8077-4752e47fc24a.png)
+
+If that's the case, you have successfully removed ocular artifacts. You can close the plot and accept the removal. A window will prompt you to Save as…  Name it as subXX_removed and save it in the folder “Removed Components” with the same filename.
+
+# 6. Re-reference A (_FCz)
+
+TODO
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
