@@ -42,6 +42,7 @@ In this step EEGlab reads up the information about the EEG setup used and create
 * Click OK and you will see the following plot:
 
 ![image](https://user-images.githubusercontent.com/77683517/212360538-e2b51088-296a-4b11-93f0-f9147056c40a.png)
+
 This plot is also useful to determine potential issues with certain channels. Each plotline should have relatively the same shape; if one of them is flat, or way further from the others, it may be broken/very noisy. You can compare that with your notes during the experiment and later during the manual rejection. You don't have to do anything at this step yet - just make a note of it.
 
 * Change the name of the dataset to subXX_chan so that you can differentiate between this version and the original version. To do this, select Edit > Dataset info. This will bring up the window shown below, and you should enter subXX_chan in the Dataset name field. Click OK, and then look in the Datasets menu. You should now see that it is named subXX_chan.
