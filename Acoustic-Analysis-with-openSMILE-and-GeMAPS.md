@@ -28,8 +28,8 @@ Create a folder in which you have all of your .wav sound files (e.g., myDIR)
 
 openSMILE does not have an inteface, everything is done through the command prompt. Open the commant prompt.
 
-Type this, replacing myDIR with your folder's path
-`cd myDIR`
+Type: `cd myDIR`, replacing myDIR with your folder's path.
+
 This will tell Windows to move to that folder.
 
 Then you should type something like this:
