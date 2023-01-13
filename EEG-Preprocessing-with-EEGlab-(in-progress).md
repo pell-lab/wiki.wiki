@@ -199,7 +199,7 @@ Interpolation can be done at any point before Artifact detection (step 11), but 
 TODO: details about interpolation
 
 
-8. Create Event List (_elist)
+# 8. Create Event List (_elist)
 
 The next step requires you to have a text file that lists all the events codes with their corresponding name.
 
