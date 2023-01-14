@@ -36,6 +36,7 @@ Then you should type something like this:
 `for %i in (*.wav) do SMILExtract -C C:\Pelllab\Desktop\opensmile-3.0-win-x64\config\v01b\GeMAPSv01b.conf -I %i -csvoutput myresults.csv`
 
 Let's decompose:
+
  `for %i in (*.wav)` iterates through each .wav file in the folder
 
 `do SMILExtract -C` is the base openSMILE function that tells openSMILE to extract audio features based on a given feature set
