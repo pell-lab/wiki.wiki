@@ -259,7 +259,7 @@ This [matlab script](https://mcgill.sharepoint.com/:u:/r/sites/Neuropragmaticsan
 # Grand Average
 
 Once you have an average file for each subject, you can create a Grand Average (in the ERPlab drop-down menu) of all the erpsets.
-Then you can start looking at your data
+Then you can start looking at your data!
 
 * _ERPlab > Plot ERP waveforms_
 
@@ -268,3 +268,16 @@ Then you can start looking at your data
 
 * Enjoy the thrill of finally seeing your data!
 
+
+# More
+
+If you want to learn more about EEGlab and ERPlab, check out the website: https://sccn.ucsd.edu/eeglab/index.php
+
+I also recommend reading An Introduction to the Event-Related Potential Technique by Steven Luck:
+Luck, S. J. (2014). An introduction to the event-related potential technique. MIT press.
+
+It is available online through the [McGill library website](https://mcgill.on.worldcat.org/search/detail/881627504?datasource=library_web&search_field=all_fields&search=true&database=all&scope=wz%3A12129&format=&clusterResults=on&func=find-b&q=&topLod=0&queryString=luck%20introduction%20to%20erp&find=Go), and there should be a hardcopy in the lab as well.
+
+
+
+ 
