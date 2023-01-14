@@ -19,9 +19,7 @@ Note that EEGlab is often updated and some of the commands and menus might have 
 
 * Then another popup window “Dataset info”. Name it based on your naming convention (e.g., subXX - XX beign your subject number)
 
-* Click _File > save current dataset_ and save in the “0. Converted to SET files” folder, this creates a .set file. Name it as sub[subjectnumber] 
-
-All further steps are assumed to occur within “Analysis” folder.
+* Click _File > save current dataset_ and save in the “0. Converted to SET files” folder, this creates a .set file. Name it as subXX.set (or however you prefer).
   
 
 
