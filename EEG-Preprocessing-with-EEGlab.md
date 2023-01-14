@@ -9,7 +9,8 @@ Note that EEGlab is often updated and some of the commands and menus might have 
 
 This is just one way to process EEG data, and most ERP experiments in the lab followed this procedure. If you want to learn more about EEGlab and ERPlab, check out the website: https://sccn.ucsd.edu/eeglab/index.php
 
-I also recommend reading An Introduction to the Event-Related Potential Technique by Steven Luck:
+I also recommend reading _An Introduction to the Event-Related Potential Technique_ by Steven Luck:
+
 Luck, S. J. (2014). An introduction to the event-related potential technique. MIT press.
 
 It is available online through the [McGill library website](https://mcgill.on.worldcat.org/search/detail/881627504?datasource=library_web&search_field=all_fields&search=true&database=all&scope=wz%3A12129&format=&clusterResults=on&func=find-b&q=&topLod=0&queryString=luck%20introduction%20to%20erp&find=Go), and there should be a hardcopy in the lab as well.
