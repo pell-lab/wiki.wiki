@@ -49,7 +49,7 @@ Let's decompose:
 
 You now have a csv file with all your features, one line for each file. To make sure your know to which file each line corresponds, create another csv file with the file names:
 
-`/s *.wav > filenames.txt`
+`dir /s *.wav > filenames.txt`
 
 Then merge the two files and you are ready to analyze!
 
