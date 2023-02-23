@@ -12,10 +12,9 @@ If you are a member of the Pell lab, you can contribute to the wiki by:
 ### Github
 * Writing and editing a GitHub page. :construction_worker: _in construction_
 
-### EEG equipment 
-Tutorials and workflows for operating the equipment in our EEG room to successfully run experiments:
-* Tutorial: EEG recording :scream_cat:_pending!_
-* Setting up the monitors for experiments :scream_cat: _pending!_
+### EEG 
+EEG workflows and tutorials
+* [EEG Preprocessing with EEGlab](https://github.com/pell-lab/wiki/wiki/EEG-Preprocessing-with-EEGlab)
 
 ### Writing experiments
 We use several tools to write experiments, present stimuli, and collect data from participants. Here we collect tutorials, code, FAQs, and tricks to use *PsychToolbox*, *jsPsych*, etc.
@@ -27,12 +26,15 @@ We use several tools to write experiments, present stimuli, and collect data fro
 R is a robust open-source statistical analysis and modeling tool. Sharing code with others and using others' code is the best way to learn and ensure methodological consistency across studies.
 * _let's create a tutorial here_
 
-### Praat
-* _let's create a tutorial here_
+### Acoustic analysis
+* [openSMILE and GeMAPS](https://github.com/pell-lab/wiki/wiki/Acoustic-Analysis-with-openSMILE-and-GeMAPS)
+
+### Resources
+* [Corpora and Semantic Norms Resources](https://github.com/pell-lab/wiki/wiki/Corpora-and-Semantic-Norms-Resources-(in-progress))
+
 
 ### Neuroimaging data processing and analysis with MATLAB
 * _let's create a tutorial here_
 
-### Advanced tutorials
-[...]
+
 
