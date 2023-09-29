@@ -11,13 +11,13 @@ This will generate a text or CSV file with the peak latency values for each bin 
 
 ## Mean Amplitude Extraction
 
-Now it is time to compute the mean amplitude values that will be later used for statistical testing. Again you will use the EEGLAB function `pop_geterpvalues()`, but now specifying that the measure to be extracted is mean amplitude (`'meanbl'`). See the [documentation](https://github.com/ucdavis/erplab/blob/master/pop_functions/pop_geterpvalues.m) again for details. And, here too, you can download [a script](https://github.com/pell-lab/wiki/blob/main/erp_analysis/MeasureExtractionOnset.m) that we have used in the lab and adapt it to your experiment.
+Now it is time to compute the mean amplitude values (although you could choose another type of measure instead) that will be later used for statistical testing. Again you will use the EEGLAB function `pop_geterpvalues()`, but now specifying that the measure to be extracted is mean amplitude (`'meanbl'`). See the [documentation](https://github.com/ucdavis/erplab/blob/master/pop_functions/pop_geterpvalues.m) again for details. And, here too, you can download [a script](https://github.com/pell-lab/wiki/blob/main/erp_analysis/MeasureExtractionOnset.m) that we have used in the lab and adapt it to your experiment.
 
-Again, this will generate a TXT or CSV data table containing all the mean amplitude values for each bin at each electrode and for each subject. These files are the ones you will be using for statistical testing.
+Again, this will generate a TXT or CSV data table containing all the mean amplitude values for each bin at each electrode and for each subject. These files are the ones you will be using for statistical testing. Note that a naming convention you can use is of the type "N100_onset_95-155.txt", which would indicate that the values correspond to: a) the N100 ERP, b) the onset of the acoustic signal, and c) a time window from 95ms to 155ms after sentence onset.
 
 ## Statistical Testing
 
-For statistical testing, we will be using R.
+For statistical testing, we will use R.
 
 
  
