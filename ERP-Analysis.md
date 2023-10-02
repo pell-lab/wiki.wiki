@@ -21,7 +21,7 @@ For statistical testing, we will use R. For this example, I used our accent perc
 
 The following R libraries are required, so make sure to have them installed beforehand:
 
-```{r}
+```R
 library(dplyr)
 library(readr)
 library(tidyr)
@@ -33,12 +33,12 @@ The first three libraries are for data reading and wrangling, whereas the other 
 
 An important early step is to define your regions of interest (ROIs). A common assignation of electrodes to different ROIs that we have used in the lab [can be found here](https://github.com/pell-lab/wiki/blob/main/erp_analysis/rois.csv). Read that file and save it as a new variable in your workspace:
 
-```{r}
+```R
 rois <- read_csv("data/rois.csv") %>% mutate(ROI = factor(ROI))
 ```
 
 Then, of course, load all the ERP mean amplitude files generated in previous steps: 
-```{r}
+```R
 n100 <- read_table("data/N1Onset95-155.txt") %>% rename ("n100" = "value")
 p200 <- read_table("data/P2Onset210-270.txt") %>% rename ("p200" = "value")
 lpp_ons <- read_table("data/LPP_Onset_600-1000.txt") %>%  rename("lpp" = "value")
@@ -52,7 +52,7 @@ Here, a crucial step is to integrate these dataframes and the ROI information in
 4. **filter** out electrodes that don't belong to any ROI.
 5. **select** and keep only the columns that we need. 
 
-```{r}
+```R
 onset_mean_amp <- n100 %>% 
   inner_join(p200) %>%
   inner_join(lpp_ons) %>% 
