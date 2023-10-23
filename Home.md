@@ -10,31 +10,27 @@ If you are a member of the Pell lab, you can contribute to the wiki by:
 
 ## Content
 ### Github
-* Writing and editing a GitHub page. :construction_worker: _in construction_
+* [Writing and editing a GitHub page](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 ### EEG 
 EEG workflows and tutorials
 * [EEG Preprocessing with EEGlab](https://github.com/pell-lab/wiki/wiki/EEG-Preprocessing-with-EEGlab)
+* [ERP Analysis with linear mixed-effects](https://github.com/pell-lab/wiki/wiki/ERP-Analysis)
 
 ### Writing experiments
 We use several tools to write experiments, present stimuli, and collect data from participants. Here we collect tutorials, code, FAQs, and tricks to use *PsychToolbox*, *jsPsych*, etc.
 * [Using the Cedrus Response box (Psychtoolbox)](https://github.com/pell-lab/wiki/wiki/Using-the-Cedrus-response-box-(Psychtoolbox))
 * [Recording EEG triggers (Psychtoolbox)](https://github.com/pell-lab/wiki/wiki/Recording-EEG-triggers-(Psychtoolbox))
-* Display timing accuracy diagnostics with Psychtoolbox :construction_worker: _in construction
 
 ### Data analysis with R 
 R is a robust open-source statistical analysis and modeling tool. Sharing code with others and using others' code is the best way to learn and ensure methodological consistency across studies.
-* _let's create a tutorial here_
+* [ERP Analysis with linear mixed-effects](https://github.com/pell-lab/wiki/wiki/ERP-Analysis)
 
 ### Acoustic analysis
 * [openSMILE and GeMAPS](https://github.com/pell-lab/wiki/wiki/Acoustic-Analysis-with-openSMILE-and-GeMAPS)
 
 ### Resources
 * [Corpora and Semantic Norms Resources](https://github.com/pell-lab/wiki/wiki/Corpora-and-Semantic-Norms-Resources-(in-progress))
-
-
-### Neuroimaging data processing and analysis with MATLAB
-* _let's create a tutorial here_
-
-
+* [A Practical Guide to EEG Hyperscanning in Joint Action Research: From Motivation to Implementation (Zamm et al., 2023)](https://osf.io/preprints/psyarxiv/fy4kn/)
+* [The Hyperscanning Python Pipeline](https://github.com/ppsp-team/HyPyP)
 
