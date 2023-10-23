@@ -16,10 +16,8 @@ If you are a member of the Pell lab, you can contribute to the wiki by:
 EEG workflows and tutorials
 * [EEG Preprocessing with EEGlab](https://github.com/pell-lab/wiki/wiki/EEG-Preprocessing-with-EEGlab)
 * [ERP Analysis with linear mixed-effects](https://github.com/pell-lab/wiki/wiki/ERP-Analysis)
-
-### Writing experiments
-We use several tools to write experiments, present stimuli, and collect data from participants. Here we collect tutorials, code, FAQs, and tricks to use *PsychToolbox*, *jsPsych*, etc.
 * [Using the Cedrus Response box (Psychtoolbox)](https://github.com/pell-lab/wiki/wiki/Using-the-Cedrus-response-box-(Psychtoolbox))
+* [Recording EEG triggers (Psychtoolbox) (New System)](https://github.com/pell-lab/wiki/wiki/Recording-EEG-triggers-(Psychtoolbox)-(New-System))
 * [[Deprecated] Recording EEG triggers (Psychtoolbox) (Old System)](https://github.com/pell-lab/wiki/wiki/%5BDeprecated%5D-Recording-EEG-triggers-(Psychtoolbox)-(Old-System))
 
 ### Data analysis with R 
