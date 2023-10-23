@@ -18,7 +18,7 @@ EEG workflows and tutorials
 * [ERP Analysis with linear mixed-effects](https://github.com/pell-lab/wiki/wiki/ERP-Analysis)
 * [Using the Cedrus Response box (Psychtoolbox)](https://github.com/pell-lab/wiki/wiki/Using-the-Cedrus-response-box-(Psychtoolbox))
 * [Recording EEG triggers (Psychtoolbox) (New System)](https://github.com/pell-lab/wiki/wiki/Recording-EEG-triggers-(Psychtoolbox)-(New-System))
-* [[Deprecated] Recording EEG triggers (Psychtoolbox) (Old System)](https://github.com/pell-lab/wiki/wiki/%5BDeprecated%5D-Recording-EEG-triggers-(Psychtoolbox)-(Old-System))
+* [Recording EEG triggers (Psychtoolbox) (Old System) [Deprecated]](https://github.com/pell-lab/wiki/wiki/%5BDeprecated%5D-Recording-EEG-triggers-(Psychtoolbox)-(Old-System))
 
 ### Data analysis with R 
 R is a robust open-source statistical analysis and modeling tool. Sharing code with others and using others' code is the best way to learn and ensure methodological consistency across studies.
