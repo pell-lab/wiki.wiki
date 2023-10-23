@@ -20,7 +20,7 @@ EEG workflows and tutorials
 ### Writing experiments
 We use several tools to write experiments, present stimuli, and collect data from participants. Here we collect tutorials, code, FAQs, and tricks to use *PsychToolbox*, *jsPsych*, etc.
 * [Using the Cedrus Response box (Psychtoolbox)](https://github.com/pell-lab/wiki/wiki/Using-the-Cedrus-response-box-(Psychtoolbox))
-* [Recording EEG triggers (Psychtoolbox)](https://github.com/pell-lab/wiki/wiki/Recording-EEG-triggers-(Psychtoolbox))
+* [[Deprecated] Recording EEG triggers (Psychtoolbox) (Old System)](https://github.com/pell-lab/wiki/wiki/Recording-EEG-triggers-(Psychtoolbox))
 
 ### Data analysis with R 
 R is a robust open-source statistical analysis and modeling tool. Sharing code with others and using others' code is the best way to learn and ensure methodological consistency across studies.
