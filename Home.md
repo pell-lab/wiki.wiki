@@ -31,4 +31,5 @@ R is a robust open-source statistical analysis and modeling tool. Sharing code w
 * [Corpora and Semantic Norms Resources](https://github.com/pell-lab/wiki/wiki/Corpora-and-Semantic-Norms-Resources-(in-progress))
 * [A Practical Guide to EEG Hyperscanning in Joint Action Research: From Motivation to Implementation (Zamm et al., 2023)](https://osf.io/preprints/psyarxiv/fy4kn/)
 * [The Hyperscanning Python Pipeline](https://github.com/ppsp-team/HyPyP)
+* [Tutorial on Creating a Web-based Auditory Perception Experiment with JsPsych](https://www.youtube.com/watch?v=FH999P3QFx0)
 
