@@ -21,7 +21,7 @@ EEG workflows and tutorials
 
 ### Data analysis with R 
 R is a robust open-source statistical analysis and modeling tool. Sharing code with others and using others' code is the best way to learn and ensure methodological consistency across studies.
-* [ERP Analysis with linear mixed-effects](https://github.com/pell-lab/wiki/wiki/ERP-Analysis)
+* [ERP Analysis with LMMs](https://github.com/pell-lab/wiki/wiki/ERP-Analysis)
 
 ### Acoustic analysis
 * [openSMILE and GeMAPS](https://github.com/pell-lab/wiki/wiki/Acoustic-Analysis-with-openSMILE-and-GeMAPS)
