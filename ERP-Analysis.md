@@ -93,10 +93,10 @@ onset_mean_amp_tidy <- onset_mean_amp %>%
          type = relevel(type, ref = "praises"))
 ```
 
-Everything is now set to fit the Linear Mixed-Effects models. For instance, here we want to model the mean amplitude of the N100 component as a function of accent, type of utterance, ROI, their interaction, and the random intercept effects by participant (`subject`).
+Everything is now set to fit the Linear Mixed-Effects models. For instance, here we want to model the mean amplitude of the N100 component as a function of accent, type of utterance, ROI, and their interaction, with by-participant random intercepts and slopes. 
 
 ```R
-mod <- lmer(n100 ~ accent * type * ROI + (1 | subject), data = onset_mean_amp_tidy, REML = FALSE)
+mod <- lmer(n100 ~ accent * type * ROI + (accent * type | subject), data = onset_mean_amp_tidy, REML = FALSE)
 anova(mod)
 ```
 
