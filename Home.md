@@ -15,10 +15,9 @@ If you are a member of the Pell lab, you can contribute to the wiki by:
 ### EEG 
 EEG workflows and tutorials
 * [EEG Preprocessing with EEGlab](https://github.com/pell-lab/wiki/wiki/EEG-Preprocessing-with-EEGlab)
-* [ERP Analysis with linear mixed-effects](https://github.com/pell-lab/wiki/wiki/ERP-Analysis)
-* [Using the Cedrus Response box (Psychtoolbox)](https://github.com/pell-lab/wiki/wiki/Using-the-Cedrus-response-box-(Psychtoolbox))
+* [ERP Analysis with LMMs](https://github.com/pell-lab/wiki/wiki/ERP-Analysis)
 * [Recording EEG triggers (Psychtoolbox) (New System)](https://github.com/pell-lab/wiki/wiki/Recording-EEG-triggers-(Psychtoolbox)-(New-System))
-* [Recording EEG triggers (Psychtoolbox) (Old System) [Deprecated]](https://github.com/pell-lab/wiki/wiki/%5BDeprecated%5D-Recording-EEG-triggers-(Psychtoolbox)-(Old-System))
+* [Useful MATLAB functions for EEG data](https://github.com/pell-lab/wiki/wiki/Useful-MATLAB-functions-for-EEG)
 
 ### Data analysis with R 
 R is a robust open-source statistical analysis and modeling tool. Sharing code with others and using others' code is the best way to learn and ensure methodological consistency across studies.
