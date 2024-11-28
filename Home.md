@@ -18,6 +18,7 @@ EEG workflows and tutorials
 * [ERP Analysis with LMMs](https://github.com/pell-lab/wiki/wiki/ERP-Analysis)
 * [Recording EEG triggers (Psychtoolbox) (New System)](https://github.com/pell-lab/wiki/wiki/Recording-EEG-triggers-(Psychtoolbox)-(New-System))
 * [Useful MATLAB functions for EEG data](https://github.com/pell-lab/wiki/wiki/Useful-MATLAB-functions-for-EEG)
+* [Identifying rejected trials within ERPLAB](https://html-preview.github.io/?url=https://github.com/pell-lab/wiki/blob/41b702f0d202b98f2a3bafa6df3055c3001baaa6/In%20preparation/peterlam_rejTrialID.html)
 
 ### Data analysis with R 
 R is a robust open-source statistical analysis and modeling tool. Sharing code with others and using others' code is the best way to learn and ensure methodological consistency across studies.
