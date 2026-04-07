@@ -1,4 +1,5 @@
 >Preregistration is the practice of posting a time-stamped, read-only version of your study plan to a public repository before beginning data >collection or analysis. This establishes a transparent record of your research intentions.
+
 [OSF Guide on Pre-registrations](https://help.osf.io/article/330-welcome-to-registrations)
 
 Given the degrees of freedom a researcher has for ERP data collection, analysis, and reporting, pre-registration is particularly relevant and important. Given the heterogeneous landscape of reporting, Govaart and colleagues created a [Preregistration template for EEG and ERP Methods](https://doi.org/10.31222/osf.io/4nvpt). 
