@@ -15,10 +15,10 @@ This is a directory of research projects in the lab. The idea is to have one pag
 
 Here is a template: [[Project page template]]
 
-Active:
+* Active:
 
-Past:
-[[Accent‐Politeness EEG Project]]
+* Past:
+  * [[Accent‐Politeness EEG Project]]
 
 # Tools
 ## Github
