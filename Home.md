@@ -8,8 +8,15 @@ If you are a member of the Pell lab, you can contribute to the wiki by:
   
 > :point_up: To contribute you will need to have a [GitHub](https://github.com/) account (it is free and easy), or log in using the lab account credentials.
 
-## [[Lab Projects (Under construction)]]
+## Lab Projects (Under construction)
+This is a directory of research projects in the lab. The idea is to have one page for each project, which describes briefly the project and, crucially, links to different components of that project (e.g., preregistration, datasets, code, pre-prints).
 
+Here is a template: [[Project page template]]
+
+### Active
+
+### Past
+[[Accent‐Politeness EEG Project]]
 
 ## Tools
 ### Github
