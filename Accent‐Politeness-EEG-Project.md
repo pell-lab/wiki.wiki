@@ -9,7 +9,7 @@ This study was not pre-registered
 ## Data
 [Internal Sharepoint](https://mcgill.sharepoint.com/:f:/r/sites/NeuropragmaticsandEmotionLab_Group/Shared%20Documents/Studies%20-%20Published/2025%20Brain%20Research%20-%20The%20Influence%20of%20speaker%20accent%20on%20the%20neurocognitive%20processing%20of%20politeness/04%20EEG%20Experiment%20(2023%20Dec-2024%20Apr)/Data?csf=1&web=1&e=EKYsaS)
 
-Upon request for external access ([cheuk.lam@mail.mcgill.ca](mailto:cheuk.lam@mail.mcgill.ca))
+Upon request for external access (contact PhD student Peter Lam: [cheuk.lam@mail.mcgill.ca](mailto:cheuk.lam@mail.mcgill.ca))
 
 ## Analysis code
 Same with data
