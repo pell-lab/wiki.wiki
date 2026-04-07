@@ -1,4 +1,4 @@
->Preregistration is the practice of posting a time-stamped, read-only version of your study plan to a public repository before beginning data >collection or analysis. This establishes a transparent record of your research intentions.
+>Preregistration is the practice of posting a time-stamped, read-only version of your study plan to a public repository before beginning data collection or analysis. This establishes a transparent record of your research intentions.
 
 [OSF Guide on Pre-registrations](https://help.osf.io/article/330-welcome-to-registrations)
 
