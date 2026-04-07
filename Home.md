@@ -8,7 +8,10 @@ If you are a member of the Pell lab, you can contribute to the wiki by:
   
 > :point_up: To contribute you will need to have a [GitHub](https://github.com/) account (it is free and easy), or log in using the lab account credentials.
 
-## Content
+## [[Lab Projects (Under construction)]]
+
+
+## Tools
 ### Github
 * [Writing and editing a GitHub page](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
