@@ -13,4 +13,4 @@ This template can be selected as a drop-down option when creating a study prereg
 
 # Additional resources
 * For details and context, here is the [detailed paper (Paul et al., 2021)](https://doi.org/10.1016/j.ijpsycho.2021.02.016) and a [recent blog post](https://www.cos.io/blog/introducing-the-eeg-and-erp-methods-template-qa-with-gisela-govaart-and-antonio-schettino).
-* Lab meeting introductory [slides](https://github.com/lchpeterlam/general_stuff/tree/75a4e976b3908d49177f7fbae85fea2aa08f3e26/Tutorials%20by%20Peter/Open%20science/LabMeeting_20260414)
+* Lab meeting introductory [slides (2026 April)](https://github.com/lchpeterlam/general_stuff/tree/75a4e976b3908d49177f7fbae85fea2aa08f3e26/Tutorials%20by%20Peter/Open%20science/LabMeeting_20260414)
