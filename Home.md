@@ -22,7 +22,6 @@ EEG workflows and tutorials
 * [Useful MATLAB functions for EEG data](https://github.com/pell-lab/wiki/wiki/Useful-MATLAB-functions-for-EEG)
 * [Identifying rejected trials within ERPLAB](https://html-preview.github.io/?url=https://github.com/pell-lab/wiki/blob/722e9b24c0038321637318c69ee1895c05d627a9/In%20preparation/peterlam_rejTrialID.html)
 * [Visualizing Regions of Interest (ROIs) on a Scalp Map](https://github.com/lchpeterlam/Plotting-electrode-ROI-assignment)
-* [[Preregistration template of EEG and ERP methods]]
 
 ## Data analysis with R 
 R is a robust open-source statistical analysis and modeling tool. Sharing code with others and using others' code is the best way to learn and ensure methodological consistency across studies.
@@ -36,6 +35,9 @@ R is a robust open-source statistical analysis and modeling tool. Sharing code w
 * [A Practical Guide to EEG Hyperscanning in Joint Action Research: From Motivation to Implementation (Zamm et al., 2023)](https://osf.io/preprints/psyarxiv/fy4kn/)
 * [The Hyperscanning Python Pipeline](https://github.com/ppsp-team/HyPyP)
 * [Tutorial on Creating a Web-based Auditory Perception Experiment with JsPsych](https://www.youtube.com/watch?v=FH999P3QFx0)
+
+## Open Science
+* [[Preregistration template of EEG and ERP methods]]
 
 # Lab Projects (Under construction)
 This is a directory of research projects in the lab. The idea is to have one page for each project, which describes briefly the project and, crucially, links to different components of that project (e.g., preregistration, datasets, code, pre-prints).
