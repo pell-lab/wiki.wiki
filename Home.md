@@ -10,16 +10,6 @@ If you are a member of the Pell lab, you can contribute to the wiki by:
   
 > :point_up: To contribute you will need to have a [GitHub](https://github.com/) account (it is free and easy), or log in using the lab account credentials.
 
-# Lab Projects (Under construction)
-This is a directory of research projects in the lab. The idea is to have one page for each project, which describes briefly the project and, crucially, links to different components of that project (e.g., preregistration, datasets, code, pre-prints).
-
-Here is a template: [[Project page template]]
-
-* Active:
-
-* Past:
-  * [[Accent‐Politeness EEG Project]]
-
 # Tools
 ## Github
 * [Writing and editing a GitHub page](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
@@ -46,3 +36,13 @@ R is a robust open-source statistical analysis and modeling tool. Sharing code w
 * [A Practical Guide to EEG Hyperscanning in Joint Action Research: From Motivation to Implementation (Zamm et al., 2023)](https://osf.io/preprints/psyarxiv/fy4kn/)
 * [The Hyperscanning Python Pipeline](https://github.com/ppsp-team/HyPyP)
 * [Tutorial on Creating a Web-based Auditory Perception Experiment with JsPsych](https://www.youtube.com/watch?v=FH999P3QFx0)
+
+# Lab Projects (Under construction)
+This is a directory of research projects in the lab. The idea is to have one page for each project, which describes briefly the project and, crucially, links to different components of that project (e.g., preregistration, datasets, code, pre-prints).
+
+Here is a [[Project page template]]
+
+* Active:
+
+* Past:
+  * [[Accent‐Politeness EEG Project]]
